@@ -33,6 +33,15 @@ Most of my thinking now goes into agentic systems: how to design them, where to 
 
 <br>
 
+**Stack**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Salesforce, TypeScript, React, Expo, Node.js, Java, Python, Postgres, Supabase, Cloudflare, Playwright, GitHub Actions" src="assets/stack-light.svg" width="100%">
+</picture>
+
+<br>
+
 **What I hold to**
 
 The data model is the product. Get it right and everything else gets easier.<br>
@@ -46,4 +55,4 @@ Off the clock, I make music and sing. Different instrument, same rule: keep at i
 
 <br>
 
-[LinkedIn](https://www.linkedin.com/in/brundhan-nalla/) · [Trailhead](https://www.salesforce.com/trailblazer/brundhannalla)
+<a href="https://www.linkedin.com/in/brundhan-nalla/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg">  <img alt="LinkedIn" src="assets/btn-linkedin-light.svg" width="220"></picture></a>&nbsp;&nbsp;<a href="https://www.salesforce.com/trailblazer/brundhannalla"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-trailhead-dark.svg">  <img alt="Trailhead" src="assets/btn-trailhead-light.svg" width="220"></picture></a>
