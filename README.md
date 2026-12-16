@@ -5,12 +5,6 @@
 
 <br>
 
-I've spent six years inside enterprise platforms, the kind where one release reaches thousands of users and a missed edge case costs real money. I design how these systems are built, how they connect to everything around them, and how they stay stable as they grow.
-
-Most of my thinking now goes into agentic systems: how to design them, where to draw their limits, and what it takes to trust them with real work in production.
-
-<br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/zyrigen-dark.svg">
   <img alt="Now building ZyriGen, the operating system for India's independent gyms." src="assets/zyrigen-light.svg" width="100%">
@@ -18,7 +12,15 @@ Most of my thinking now goes into agentic systems: how to design them, where to 
 
 <br>
 
-The gym down the road still runs on a register, a biometric machine and a WhatsApp group. Nobody notices when a member stops coming. ZyriGen gives that gym a product as good as the big chains have, under its own name. Hyderabad first, then the rest of India.
+The gym down the road still runs on a register, a biometric machine and a WhatsApp group. You pay for a year, stop going, and nobody calls.
+
+ZyriGen is how I want to change that. One app that connects a local gym and its members every day, not only on fee day. A product as good as the big chains have, under the gym's own name. Hyderabad first, then every independent gym in India.
+
+<br>
+
+By day, I've spent six years inside enterprise platforms, the kind where one release reaches thousands of users and a missed edge case costs real money. I design how these systems are built, how they connect to everything around them, and how they stay stable as they grow.
+
+Most of my thinking now goes into agentic systems: how to design them, where to draw their limits, and what it takes to trust them with real work in production.
 
 <br>
 
