@@ -18,7 +18,7 @@ ZyriGen is how I want to change that. One app that connects a local gym and its 
 
 <br>
 
-By day, I've spent six years inside enterprise platforms, the kind where one release reaches thousands of users and a missed edge case costs real money. I design how these systems are built, how they connect to everything around them, and how they stay stable as they grow.
+By day, I work on enterprise platforms. Six years now, on the kind where one release reaches thousands of users and a missed edge case costs real money. I design how these systems are built, how they connect to everything around them, and how they stay stable as they grow.
 
 Most of my thinking now goes into agentic systems: how to design them, where to draw their limits, and what it takes to trust them with real work in production.
 
