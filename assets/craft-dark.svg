@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="What I work across: architecture, platforms, data and integrations, quality engineering, security, agentic systems.">
+
+<style>
+ .sans{font-family:ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+ @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+ .pulse{animation:pulse 2.4s ease-in-out infinite}
+ @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="388" height="183" rx="14" fill="#161C17" stroke="#262F28"/>
+<rect x="28.5" y="34.5" width="8" height="8" rx="2" fill="#C8F135"/>
+<text class="mono" x="46.5" y="42.5" font-size="12" letter-spacing="1.8" fill="#B2BCB3">ARCHITECTURE</text>
+<text class="sans" x="28.5" y="86.5" font-size="16.5" fill="#ECF1E9">System design and data modelling</text>
+<text class="sans" x="28.5" y="116.5" font-size="16.5" fill="#ECF1E9">Design patterns, clean boundaries</text>
+<text class="sans" x="28.5" y="146.5" font-size="16.5" fill="#ECF1E9">Event-driven and multi-tenant design</text>
+<rect x="401.5" y="0.5" width="388" height="183" rx="14" fill="#161C17" stroke="#262F28"/>
+<rect x="429.5" y="34.5" width="8" height="8" rx="2" fill="#C8F135"/>
+<text class="mono" x="447.5" y="42.5" font-size="12" letter-spacing="1.8" fill="#B2BCB3">PLATFORMS</text>
+<text class="sans" x="429.5" y="86.5" font-size="16.5" fill="#ECF1E9">Salesforce: Apex, LWC, Flows, SOQL</text>
+<text class="sans" x="429.5" y="116.5" font-size="16.5" fill="#ECF1E9">Experience Cloud, CPQ, managed packages</text>
+<text class="sans" x="429.5" y="146.5" font-size="16.5" fill="#ECF1E9">TypeScript, React, React Native, Node</text>
+<rect x="802.5" y="0.5" width="388" height="183" rx="14" fill="#161C17" stroke="#262F28"/>
+<rect x="830.5" y="34.5" width="8" height="8" rx="2" fill="#C8F135"/>
+<text class="mono" x="848.5" y="42.5" font-size="12" letter-spacing="1.8" fill="#B2BCB3">DATA AND INTEGRATIONS</text>
+<text class="sans" x="830.5" y="86.5" font-size="16.5" fill="#ECF1E9">REST and SOAP APIs, ERP flows</text>
+<text class="sans" x="830.5" y="116.5" font-size="16.5" fill="#ECF1E9">PostgreSQL, Supabase, Cloudflare</text>
+<text class="sans" x="830.5" y="146.5" font-size="16.5" fill="#ECF1E9">Large migrations across orgs</text>
+<rect x="0.5" y="196.5" width="388" height="183" rx="14" fill="#161C17" stroke="#262F28"/>
+<rect x="28.5" y="230.5" width="8" height="8" rx="2" fill="#C8F135"/>
+<text class="mono" x="46.5" y="238.5" font-size="12" letter-spacing="1.8" fill="#B2BCB3">QUALITY ENGINEERING</text>
+<text class="sans" x="28.5" y="282.5" font-size="16.5" fill="#ECF1E9">Test architecture and strategy</text>
+<text class="sans" x="28.5" y="312.5" font-size="16.5" fill="#ECF1E9">Playwright UI + API, BDD</text>
+<text class="sans" x="28.5" y="342.5" font-size="16.5" fill="#ECF1E9">Quality gates in CI/CD</text>
+<rect x="401.5" y="196.5" width="388" height="183" rx="14" fill="#161C17" stroke="#262F28"/>
+<rect x="429.5" y="230.5" width="8" height="8" rx="2" fill="#C8F135"/>
+<text class="mono" x="447.5" y="238.5" font-size="12" letter-spacing="1.8" fill="#B2BCB3">SECURITY</text>
+<text class="sans" x="429.5" y="282.5" font-size="16.5" fill="#ECF1E9">Server-side checks, API reviews</text>
+<text class="sans" x="429.5" y="312.5" font-size="16.5" fill="#ECF1E9">Row-level data isolation</text>
+<text class="sans" x="429.5" y="342.5" font-size="16.5" fill="#ECF1E9">Least privilege by default</text>
+<rect x="802.5" y="196.5" width="388" height="183" rx="14" fill="#161C17" stroke="#C8F135"/>
+<rect x="830.5" y="230.5" width="8" height="8" rx="2" fill="#C8F135"/>
+<text class="mono" x="848.5" y="238.5" font-size="12" letter-spacing="1.8" fill="#C8F135">AGENTIC SYSTEMS</text>
+<text class="sans" x="830.5" y="282.5" font-size="16.5" fill="#ECF1E9">Multi-agent build workflows</text>
+<text class="sans" x="830.5" y="312.5" font-size="16.5" fill="#ECF1E9">Guardrails, checks and evaluation</text>
+<text class="sans" x="830.5" y="342.5" font-size="16.5" fill="#ECF1E9">People own the decisions</text>
+</svg>

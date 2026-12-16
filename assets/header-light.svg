@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Brundhan Nalla. I architect systems that businesses run on.">
+
+<style>
+ .sans{font-family:ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+ @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+ .pulse{animation:pulse 2.4s ease-in-out infinite}
+ @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#E6EADF"/></pattern></defs>
+<rect x="0.5" y="0.5" width="1199" height="439" rx="16" fill="#F5F7F1" stroke="#DCE0D5"/>
+<rect x="820" y="1" width="379" height="438" fill="url(#g)"/>
+<text class="mono r1" x="64" y="76" font-size="13" letter-spacing="2.2" fill="#525C51">BRUNDHAN NALLA  <tspan fill="#9AA197">/</tspan>  HYDERABAD, INDIA</text>
+<text class="sans r2" x="62" y="168" font-size="58" font-weight="700" letter-spacing="-1.6" fill="#141A13">I architect systems</text>
+<text class="sans r2" x="62" y="236" font-size="58" font-weight="700" letter-spacing="-1.6" fill="#141A13">that businesses run on<tspan fill="#4C6A00">.</tspan></text>
+<text class="sans r3" x="64" y="292" font-size="20" fill="#525C51">Enterprise platforms, integrations and agentic systems.</text>
+<text class="sans r3" x="64" y="322" font-size="20" fill="#525C51">Six years shipping to production.</text>
+<g class="r4"><rect x="64" y="358" width="236" height="34" rx="8" fill="#FFFFFF" stroke="#DCE0D5"/>
+<circle class="pulse" cx="84" cy="375" r="5" fill="#C8F135"/>
+<text class="mono" x="100" y="380" font-size="12.5" letter-spacing="1.6" fill="#141A13">NOW BUILDING ZYRIGEN</text></g>
+<path id="e0" d="M905 120 L985 215" stroke="#7D877B" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+<path id="e1" d="M1065 120 L985 215" stroke="#7D877B" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+<path id="e2" d="M985 215 L905 315" stroke="#7D877B" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+<path id="e3" d="M985 215 L1065 315" stroke="#7D877B" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+<path id="e4" d="M905 315 L985 385" stroke="#7D877B" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+<path id="e5" d="M1065 315 L985 385" stroke="#7D877B" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+<path id="e6" d="M905 315 L1065 315" stroke="#7D877B" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+<path id="e7" d="M905 120 L1065 120" stroke="#7D877B" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+<circle r="3.2" opacity="0" fill="#C8F135"><set attributeName="opacity" to="1" begin="0.0s"/><animateMotion dur="2.2s" begin="0.0s" repeatCount="indefinite"><mpath href="#e0"/></animateMotion></circle>
+<circle r="3.2" opacity="0" fill="#C8F135"><set attributeName="opacity" to="1" begin="0.4s"/><animateMotion dur="2.5500000000000003s" begin="0.4s" repeatCount="indefinite"><mpath href="#e1"/></animateMotion></circle>
+<circle r="3.2" opacity="0" fill="#C8F135"><set attributeName="opacity" to="1" begin="0.8s"/><animateMotion dur="2.9000000000000004s" begin="0.8s" repeatCount="indefinite"><mpath href="#e2"/></animateMotion></circle>
+<circle r="3.2" opacity="0" fill="#C8F135"><set attributeName="opacity" to="1" begin="1.2000000000000002s"/><animateMotion dur="3.25s" begin="1.2000000000000002s" repeatCount="indefinite"><mpath href="#e3"/></animateMotion></circle>
+<circle r="3.2" opacity="0" fill="#C8F135"><set attributeName="opacity" to="1" begin="1.6s"/><animateMotion dur="2.2s" begin="1.6s" repeatCount="indefinite"><mpath href="#e4"/></animateMotion></circle>
+<circle r="3.2" opacity="0" fill="#C8F135"><set attributeName="opacity" to="1" begin="2.0s"/><animateMotion dur="2.5500000000000003s" begin="2.0s" repeatCount="indefinite"><mpath href="#e5"/></animateMotion></circle>
+<circle r="3.2" opacity="0" fill="#C8F135"><set attributeName="opacity" to="1" begin="2.4000000000000004s"/><animateMotion dur="2.9000000000000004s" begin="2.4000000000000004s" repeatCount="indefinite"><mpath href="#e6"/></animateMotion></circle>
+<circle r="3.2" opacity="0" fill="#C8F135"><set attributeName="opacity" to="1" begin="2.8000000000000003s"/><animateMotion dur="3.25s" begin="2.8000000000000003s" repeatCount="indefinite"><mpath href="#e7"/></animateMotion></circle>
+<rect x="885.7" y="106" width="38.6" height="28" rx="7" fill="#FFFFFF" stroke="#DCE0D5"/>
+<text class="mono" x="905" y="124.5" font-size="12" text-anchor="middle" fill="#525C51">app</text>
+<rect x="1041.6" y="106" width="46.8" height="28" rx="7" fill="#FFFFFF" stroke="#DCE0D5"/>
+<text class="mono" x="1065" y="124.5" font-size="12" text-anchor="middle" fill="#525C51">edge</text>
+<rect x="965.7" y="201" width="38.6" height="28" rx="7" fill="#FFFFFF" stroke="#DCE0D5"/>
+<text class="mono" x="985" y="219.5" font-size="12" text-anchor="middle" fill="#525C51">api</text>
+<rect x="873.4" y="301" width="63.2" height="28" rx="7" fill="#FFFFFF" stroke="#DCE0D5"/>
+<text class="mono" x="905" y="319.5" font-size="12" text-anchor="middle" fill="#525C51">events</text>
+<rect x="1033.4" y="301" width="63.2" height="28" rx="7" fill="#ECEFE7" stroke="#4C6A00"/>
+<text class="mono" x="1065" y="319.5" font-size="12" text-anchor="middle" fill="#141A13">agents</text>
+<rect x="969.8" y="371" width="30.4" height="28" rx="7" fill="#FFFFFF" stroke="#DCE0D5"/>
+<text class="mono" x="985" y="389.5" font-size="12" text-anchor="middle" fill="#525C51">db</text>
+</svg>
